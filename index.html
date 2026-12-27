@@ -36,8 +36,8 @@ header{background:var(--bg)}
 h1{font-size:clamp(30px,4vw,40px);line-height:1.1}
 h1 small{display:block;font:500 15px/1.5 "Noto Sans KR",sans-serif;margin-top:8px}
 .who{display:flex;gap:clamp(20px,5vw,56px);align-items:center}.who img{flex:none;border:1px solid var(--line);width:clamp(100px,14vw,150px);height:auto;border-radius:6px;display:block}
-@media(max-width:600px){.who{align-items:flex-start;flex-wrap:wrap}.who>div{display:contents}.who h1{flex:0 0 min(56%,196px);order:1}.who img{order:2}.who p{order:3;flex-basis:100%;margin-top:0!important}}
-.who p{font-size:16px;margin-top:14px;max-width:38em}
+@media(max-width:600px){.who{align-items:flex-start;flex-wrap:wrap}.who>div{display:contents}.who{column-gap:16px}.who h1{flex:1 1 0;order:1}.who h1 small{font-size:14px;white-space:nowrap}.who img{order:2}.who p{order:3;flex-basis:100%;margin-top:0!important}}
+.who p{font-size:15px;margin-top:14px;max-width:38em}
 .maj{display:block}
 .edu{padding-bottom:clamp(28px,3.5vw,44px);max-width:1080px;margin:clamp(16px,2.5vw,28px) auto 0;width:min(90vw,100% - 40px);border-top:1px solid var(--line);padding-top:18px}.edu h2{margin-bottom:10px}
 </style>
