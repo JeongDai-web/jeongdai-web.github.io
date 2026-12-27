@@ -30,6 +30,7 @@ a{color:var(--blue);text-underline-offset:4px}
 nav{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;gap:4px;overflow-x:auto;padding:4px max(5vw - 10px,10px);scrollbar-width:none}
 nav a{flex:none;padding:10px;color:var(--ink);text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
+@media(max-width:600px){nav{gap:0}nav a{padding:12px 5px;font-size:15px}}
 header{background:var(--bg)}
 .who{max-width:1080px;margin:auto;padding:clamp(28px,5vw,64px) 0 8px;width:min(90vw,100% - 40px)}
 h1{font-size:clamp(38px,6vw,56px);line-height:1.1}
@@ -40,7 +41,7 @@ h1 small{display:block;font:500 18px/1.5 "Noto Sans KR",sans-serif;margin-top:10
 .maj{display:block}
 .edu{padding-bottom:clamp(40px,5vw,64px);max-width:1080px;margin:clamp(28px,4vw,44px) auto 0;width:min(90vw,100% - 40px);border-top:1px solid var(--line);padding-top:22px}.edu h2{font-size:22px;margin-bottom:12px}
 </style>
-<nav aria-label="페이지 메뉴"><a href="#edu">학력</a><a href="#research">연구</a><a href="#papers">논문</a><a href="#talks">발표</a><a href="#career">경력</a><a href="#teaching">강의</a><a href="#contact">연락처</a></nav>
+<nav aria-label="페이지 메뉴"><a href="#edu">학력</a><a href="#research">연구</a><a href="#papers">논문</a><a href="#talks">발표</a><a href="#career">경력</a><a href="#teaching">강의</a><a href="#contact">연락처</a><a href="#english" lang="en">English</a></nav>
 <header>
 <div class="who"><div>
 <h1>정다이 <small>위덕대학교 특수교육학부 조교수 <span class="maj">전공: 학습장애 및 정서행동장애</span></small></h1>
@@ -155,7 +156,7 @@ button:hover{background:#4a453b}
 </style>
 <footer class="band" id="contact"><div class="in">
 <div><h2>연락처</h2><p class="ask">문의: <a class="mail" href="mailto:jeongdai@uu.ac.kr">jeongdai@uu.ac.kr</a></p><dl class="office"><dt>연구실</dt><dd>공덕관 204호</dd><dt>전화</dt><dd><a href="tel:+82547601764">054-760-1764</a></dd><dt>주소</dt><dd>(38004) 경북 경주시 강동면 동해대로 261 위덕대학교</dd></dl><button id="copy" type="button">이메일 주소 복사</button></div>
-<div lang="en"><h2>In English</h2><p>Dai Jeong, Ph.D., is an assistant professor in the Department of Special Education at Uiduk University, Republic of Korea, specializing in learning disabilities and emotional and behavioral disorders. A former special education teacher, she is interested in what each learner with special educational needs should learn and how they can learn it. She studies reading and writing interventions, including self-instruction and self-monitoring strategies, and learning apps, using single-case research and meta-analysis.</p></div>
+<div lang="en" id="english"><h2>In English</h2><p>Dai Jeong, Ph.D., is an assistant professor in the Department of Special Education at Uiduk University, Republic of Korea, specializing in learning disabilities and emotional and behavioral disorders. A former special education teacher, she is interested in what each learner with special educational needs should learn and how they can learn it. She studies reading and writing interventions, including self-instruction and self-monitoring strategies, and learning apps, using single-case research and meta-analysis.</p></div>
 </div></footer>
 <script>
 {const b=document.getElementById('copy');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('jeongdai@uu.ac.kr');b.textContent='복사했습니다'}catch{b.textContent='주소를 길게 눌러 복사해 주세요'}setTimeout(()=>b.textContent='이메일 주소 복사',2500)})}
